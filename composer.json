@@ -1,0 +1,13 @@
+{
+    "name": "esolutions/peru",
+    "version": "1.0.0",
+    "description": "Peru-specific utilities: RUC/DNI validators and number to letters",
+    "type": "library",
+    "license": "proprietary",
+    "authors": [{ "name": "Carlos Erique Gaspar", "email": "eriquegasparcarlos@gmail.com" }],
+    "require": { "php": "^8.2" },
+    "autoload": {
+        "psr-4": { "Esolutions\\Peru\\": "src/" }
+    },
+    "minimum-stability": "stable"
+}
