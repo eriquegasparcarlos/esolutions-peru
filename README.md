@@ -4,15 +4,6 @@ Utilidades específicas para el mercado peruano: validación de documentos de id
 
 ## Instalación
 
-```json
-"repositories": [
-    { "type": "vcs", "url": "https://github.com/eriquegasparcarlos/esolutions-peru" }
-],
-"require": {
-    "esolutions/peru": "^1.0"
-}
-```
-
 ```bash
 composer require esolutions/peru
 ```

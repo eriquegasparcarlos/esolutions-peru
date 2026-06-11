@@ -1,6 +1,5 @@
 {
     "name": "esolutions/peru",
-    "version": "1.0.0",
     "description": "Peru-specific utilities: RUC/DNI validators and number to letters",
     "type": "library",
     "license": "proprietary",
